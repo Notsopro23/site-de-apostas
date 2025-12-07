@@ -1,0 +1,78 @@
+body {background: url(Imagem/Casino.jpg);background-size: 100%; background-attachment: fixed;}
+.container {position: relative;}
+.dentro input {
+    position: absolute;
+    top: 50%;
+    left: 12.4%;
+    border: none;
+width: 18.8%;
+height: 20.8%;
+font-size: 500%;}
+.botao button{
+        position: absolute;
+        background-color: rgba(0, 0, 0, 0);
+        border: none;
+        top: 20%;
+        left: 34%;
+        width: 9%;
+        height: auto;
+                max-width: 100%;
+    -moz-transition: all 0,1s;
+    -webkit-transition: all 0,1s;
+    transition: all ,0.1s;
+    }
+.container img {
+    width: 45%;
+    height: auto;}
+.botao:hover img {
+        -moz-transform: scale(1.1);
+-webkit-transform: scale(1.1);
+transform: scale(1.1);}
+.tabela table{
+        position: absolute;
+        top: 40%;
+        left: 48.5%;
+        width: 45%;
+        height: auto;
+        font-size: 100%;
+}
+.fim {display: flex;
+justify-content: center;
+align-items: center;}
+
+.fim img{
+        max-width: 100%;
+    -moz-transition: all 0,1s;
+    -webkit-transition: all 0,1s;
+    transition: all ,0.1s;
+}
+.fim:hover img{
+-moz-transform: scale(1.1);
+-webkit-transform: scale(1.1);
+transform: scale(1.1);
+}
+.check {position: relative;}
+.check table{
+        background-image: url(Imagem/cheque.jpg);
+        position: absolute;
+        left: 25%;
+        border: 5px solid lightblue;
+        width: 50%;
+        height: 40%;
+}
+.check th{border: none;}
+.check td{border: none;}
+.ns{    display: flex;
+        justify-content: right;
+        align-items: center;
+        gap: 5px
+}
+.money{
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        gap: 5px;
+}
+.tudo{position: relative;
+        display: flex;
+}
